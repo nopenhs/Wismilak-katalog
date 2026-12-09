@@ -1,0 +1,1083 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wismilak Digital Services — Von Dutch Workshirt 1949 - Black</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            tokped: {
+              50: '#eefcf0',
+              100: '#d7f7dc',
+              500: '#03ac0e',
+              600: '#009309',
+              700: '#007709',
+            },
+            charcoal: '#18181b',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #f4f5f7;
+      color: #18181b;
+    }
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col text-charcoal">
+  <!-- Top Store & Public Policy Quick Bar -->
+  <div class="bg-charcoal text-white text-xs no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-tokped-600/20 text-tokped-100 font-semibold border border-tokped-500/40">
+          <span class="w-2 h-2 rounded-full bg-tokped-500"></span>
+          Toko Resmi &amp; Terverifikasi
+        </span>
+        <span class="text-zinc-300">Katalog POOCH_NEW • Dikirim dari Kota Bandung</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+        <a href="#cs" class="px-2.5 py-1 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-100 font-medium transition">Dukungan Pelanggan</a>
+        <a href="#tnc" class="px-2.5 py-1 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-100 font-medium transition">Terms &amp; Conditions</a>
+        <a href="#kebijakan-refund" class="px-2.5 py-1 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-zinc-100 font-medium transition">Kebijakan Refund</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Store Header -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-2xs no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <a href="#" class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-charcoal text-white font-extrabold text-base flex items-center justify-center shrink-0 shadow-xs">
+          W
+        </div>
+        <div class="min-w-0">
+          <div class="flex items-center gap-1.5">
+            <span class="font-bold text-sm sm:text-base text-slate-900 truncate">Wismilak Digital Services</span>
+            <span class="inline-flex items-center justify-center w-4 h-4 rounded-full bg-tokped-600 text-white text-[10px] font-bold shrink-0">✓</span>
+          </div>
+          <p class="text-[11px] sm:text-xs text-slate-500 truncate">Official Store &amp; Katalog Produk • POOCH_NEW</p>
+        </div>
+      </a>
+
+  <div class="order-3 sm:order-2 w-full sm:w-auto sm:flex-1 sm:max-w-md">
+    <div class="relative">
+      <input
+        id="searchInput"
+        type="text"
+        oninput="handleSearch(this.value)"
+        placeholder="Cari Von Dutch Workshirt 1949 - Black..."
+        class="w-full pl-9 pr-4 py-2 text-xs sm:text-sm rounded-xl bg-slate-100 border border-slate-200 focus:bg-white focus:border-tokped-600 focus:outline-none transition"
+      />
+      <svg class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 104.5 4.5a7.5 7.5 0 0012.15 12.15z" />
+      </svg>
+    </div>
+  </div>
+
+  <div class="order-2 sm:order-3 flex items-center gap-2">
+    <button
+      type="button"
+      onclick="toggleChatModal(true)"
+      class="px-3 py-2 text-xs font-semibold rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-800 transition"
+    >
+      Chat Toko
+    </button>
+    <button
+      type="button"
+      onclick="toggleCartDrawer(true)"
+      class="inline-flex items-center gap-2 px-3.5 py-2 text-xs font-bold rounded-xl bg-tokped-600 hover:bg-tokped-700 text-white shadow-xs transition"
+    >
+      <span>Keranjang</span>
+      <span id="cartBadge" class="px-1.5 py-0.5 text-[11px] rounded-full bg-white text-tokped-700 font-extrabold">1</span>
+    </button>
+  </div>
+</div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 space-y-8">
+    <!-- Breadcrumb -->
+    <nav class="text-xs text-slate-500 flex flex-wrap items-center gap-1.5">
+      <a href="#katalog" class="hover:text-tokped-600">Beranda</a>
+      <span>/</span>
+      <a href="#katalog" class="hover:text-tokped-600">Kemeja Kerja</a>
+      <span>/</span>
+      <span class="text-slate-800 font-medium">Von Dutch Workshirt 1949 - Black</span>
+    </nav>
+
+<!-- Main Product Detail Card -->
+<section id="katalog" class="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 sm:p-6">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
+    <!-- Left Gallery & Photo Uploader (4 cols) -->
+    <div class="lg:col-span-4 space-y-3">
+      <div class="aspect-square w-full rounded-2xl border border-slate-200 bg-white overflow-hidden relative">
+        <img
+          id="mainProductImg"
+          alt="Von Dutch Workshirt 1949 - Black"
+          class="w-full h-full object-contain p-3"
+        />
+      </div>
+
+      <div id="thumbnailStrip" class="grid grid-cols-4 gap-2"></div>
+
+      <!-- Upload Local File or Image URL -->
+      <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/80 space-y-2.5 no-print">
+        <div class="flex items-center justify-between gap-2">
+          <span class="text-xs font-bold text-slate-800">Foto Produk Katalog</span>
+          <button
+            type="button"
+            onclick="resetProductPhoto()"
+            class="text-[11px] font-semibold text-tokped-700 hover:underline"
+          >
+            Reset Foto
+          </button>
+        </div>
+        <div class="flex items-center gap-2">
+          <label class="flex-1 cursor-pointer text-center px-3 py-2 text-xs font-semibold rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-slate-800 transition">
+            <span>Pilih File Foto</span>
+            <input id="photoFileInput" type="file" accept="image/*" onchange="handlePhotoUpload(event)" class="hidden" />
+          </label>
+          <button
+            type="button"
+            onclick="toggleUrlBox()"
+            class="px-3 py-2 text-xs font-semibold rounded-xl bg-charcoal hover:bg-zinc-800 text-white transition"
+          >
+            Input URL
+          </button>
+        </div>
+        <div id="photoUrlBox" class="hidden space-y-2 pt-1">
+          <input
+            id="photoUrlInput"
+            type="url"
+            placeholder="https://contoh.com/foto-workshirt.jpg"
+            class="w-full px-3 py-1.5 text-xs rounded-lg bg-white border border-slate-300 focus:border-tokped-600 focus:outline-none"
+          />
+          <button
+            type="button"
+            onclick="applyPhotoUrl()"
+            class="w-full py-1.5 text-xs font-bold rounded-lg bg-tokped-600 hover:bg-tokped-700 text-white transition"
+          >
+            Terapkan Foto URL
+          </button>
+        </div>
+        <p id="photoStatusText" class="text-[11px] text-slate-500">Menampilkan foto katalog bawaan Von Dutch Workshirt 1949 - Black.</p>
+      </div>
+    </div>
+
+    <!-- Center Product Info & Tabs (5 cols) -->
+    <div class="lg:col-span-5 space-y-4">
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="px-2.5 py-1 rounded-lg bg-tokped-50 text-tokped-700 text-xs font-bold border border-tokped-200">
+          Official Katalog POOCH_NEW • Ready Stock
+        </span>
+        <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">
+          Kemeja Kerja / Streetwear &amp; Apparel
+        </span>
+      </div>
+
+      <h1 id="productTitle" class="text-xl sm:text-2xl font-extrabold text-slate-900 leading-snug">
+        Von Dutch Workshirt 1949 - Black
+      </h1>
+
+      <div class="flex flex-wrap items-center gap-3 text-xs sm:text-sm text-slate-600">
+        <span>Terjual <strong id="productSold" class="text-slate-900">1</strong></span>
+        <span>•</span>
+        <span class="inline-flex items-center gap-1 font-semibold text-amber-500">
+          ★ <span id="productRating" class="text-slate-900">5.0</span>
+          <span id="productReviewCount" class="text-slate-500 font-normal">(1 ulasan)</span>
+        </span>
+        <span>•</span>
+        <button type="button" onclick="toggleChatModal(true)" class="text-tokped-700 font-semibold hover:underline">
+          Diskusi (2)
+        </button>
+      </div>
+
+      <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-1.5">
+        <div class="flex flex-wrap items-baseline gap-2.5">
+          <span id="productPrice" class="text-2xl sm:text-3xl font-extrabold text-slate-900">Rp150.000</span>
+          <span id="productOriginalPrice" class="text-sm text-slate-400 line-through">Rp215.000</span>
+          <span id="productDiscount" class="px-2 py-0.5 rounded-md bg-rose-100 text-rose-700 text-xs font-bold">30% OFF</span>
+        </div>
+        <p class="text-xs text-slate-600">
+          Harga transparan termasuk pengecekan kualitas (QC) &amp; kerapian kancing/bordir sebelum pengiriman.
+        </p>
+      </div>
+
+      <!-- Color Selector -->
+      <div class="space-y-2">
+        <p class="text-xs font-bold uppercase tracking-wide text-slate-500">
+          PILIH WARNA: <span id="selectedColorLabel" class="text-slate-900">BLACK</span>
+        </p>
+        <div class="flex flex-wrap gap-2">
+          <button
+            type="button"
+            onclick="selectColor('Black')"
+            class="px-3.5 py-1.5 rounded-xl text-xs font-bold border-2 border-charcoal bg-charcoal text-white transition"
+          >
+            Black
+          </button>
+        </div>
+      </div>
+
+      <!-- Size Selector -->
+      <div class="space-y-2">
+        <div class="flex items-center justify-between">
+          <p class="text-xs font-bold uppercase tracking-wide text-slate-500">
+            PILIH UKURAN / VARIAN: <span id="selectedSizeLabel" class="text-slate-900">L</span>
+          </p>
+          <button type="button" onclick="switchTab('size')" class="text-xs font-semibold text-tokped-700 hover:underline">
+            Lihat Panduan Ukuran
+          </button>
+        </div>
+        <div id="sizeButtons" class="flex flex-wrap gap-2"></div>
+      </div>
+
+      <!-- Tabs: Detail, Panduan Ukuran, Info Pengiriman -->
+      <div class="pt-2">
+        <div class="flex border-b border-slate-200 gap-4 text-xs sm:text-sm font-semibold">
+          <button id="tabBtn-detail" type="button" onclick="switchTab('detail')" class="pb-2.5 border-b-2 border-tokped-600 text-tokped-700">
+            Detail Produk
+          </button>
+          <button id="tabBtn-size" type="button" onclick="switchTab('size')" class="pb-2.5 border-b-2 border-transparent text-slate-500 hover:text-slate-800">
+            Panduan Ukuran
+          </button>
+          <button id="tabBtn-shipping" type="button" onclick="switchTab('shipping')" class="pb-2.5 border-b-2 border-transparent text-slate-500 hover:text-slate-800">
+            Info Pengiriman
+          </button>
+        </div>
+        <div id="tabContent" class="pt-3 text-xs sm:text-sm text-slate-600 leading-relaxed space-y-2"></div>
+      </div>
+
+      <!-- Store Box -->
+      <div class="p-3.5 rounded-xl border border-slate-200 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <div class="w-10 h-10 rounded-full bg-charcoal text-white font-bold flex items-center justify-center shrink-0">
+            W
+          </div>
+          <div class="min-w-0">
+            <p class="text-xs sm:text-sm font-bold text-slate-900 truncate">Wismilak Digital Services</p>
+            <p class="text-xs text-slate-500 truncate">Kota Bandung • Toko Aktif &amp; Terpercaya</p>
+          </div>
+        </div>
+        <button
+          type="button"
+          onclick="toggleChatModal(true)"
+          class="px-3 py-1.5 rounded-xl border border-tokped-600 text-tokped-700 hover:bg-tokped-50 text-xs font-bold shrink-0 transition"
+        >
+          Tanya Toko
+        </button>
+      </div>
+    </div>
+
+    <!-- Right Purchase & Invoice Box (3 cols) -->
+    <div class="lg:col-span-3">
+      <div class="rounded-2xl border border-slate-200 bg-white p-4 space-y-4 shadow-2xs sticky top-20">
+        <h2 class="text-sm font-extrabold text-slate-900">Atur Jumlah dan Catatan</h2>
+
+        <div class="flex items-center gap-3 p-2.5 rounded-xl bg-slate-50 border border-slate-200/70">
+          <img
+            id="miniThumbImg"
+            alt="Von Dutch Workshirt 1949 - Black"
+            class="w-11 h-11 rounded-lg bg-white border border-slate-200 object-contain p-0.5 shrink-0"
+          />
+          <div class="min-w-0">
+            <p id="purchaseVariantSummary" class="text-xs font-semibold text-slate-800 truncate">Black, Ukuran L</p>
+            <p class="text-xs text-slate-500">Stok Total: <strong id="stockDisplay" class="text-tokped-600">12 tersedia</strong></p>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-2">
+          <div class="inline-flex items-center border border-slate-300 rounded-xl overflow-hidden">
+            <button type="button" onclick="changeQty(-1)" class="px-3 py-1.5 text-sm font-bold text-slate-700 hover:bg-slate-100">−</button>
+            <span id="qtyValue" class="px-3.5 py-1.5 text-xs sm:text-sm font-bold text-slate-900">1</span>
+            <button type="button" onclick="changeQty(1)" class="px-3 py-1.5 text-sm font-bold text-slate-700 hover:bg-slate-100">+</button>
+          </div>
+          <span class="text-xs text-slate-500">Min. beli 1</span>
+        </div>
+
+        <div class="space-y-1">
+          <label for="orderNoteInput" class="block text-xs font-semibold text-slate-700">Catatan untuk Penjual (Opsional)</label>
+          <input
+            id="orderNoteInput"
+            type="text"
+            placeholder="Contoh: Packing rapi / size L..."
+            class="w-full px-3 py-2 text-xs rounded-xl border border-slate-300 focus:border-tokped-600 focus:outline-none"
+          />
+        </div>
+
+        <div class="flex items-baseline justify-between pt-1 border-t border-slate-100">
+          <span class="text-xs text-slate-500">Subtotal</span>
+          <span id="subtotalDisplay" class="text-base sm:text-lg font-extrabold text-slate-900">Rp150.000</span>
+        </div>
+
+        <div class="space-y-2 no-print">
+          <button
+            type="button"
+            onclick="addToCart()"
+            class="w-full py-2.5 px-4 rounded-xl bg-tokped-600 hover:bg-tokped-700 text-white text-xs sm:text-sm font-bold shadow-xs transition"
+          >
+            + Keranjang
+          </button>
+          <button
+            type="button"
+            onclick="openInvoiceModal()"
+            class="w-full py-2.5 px-4 rounded-xl border-2 border-tokped-600 text-tokped-700 hover:bg-tokped-50 text-xs sm:text-sm font-bold transition"
+          >
+            Beli Langsung &amp; Buat Invoice
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Single-Product Catalog Grid -->
+<section class="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 sm:p-6 space-y-4">
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <div>
+      <h2 class="text-base sm:text-lg font-extrabold text-slate-900">Katalog Produk Toko</h2>
+      <p class="text-xs text-slate-500">Menampilkan produk resmi yang tersedia di etalase toko.</p>
+    </div>
+    <span class="px-3 py-1 rounded-full bg-slate-100 text-xs font-semibold text-slate-700">1 Produk Aktif</span>
+  </div>
+
+  <div id="catalogGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+</section>
+
+<!-- Public Information Links & Sections (#cs, #tnc, #kebijakan-refund) -->
+<section class="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-4 sm:p-6 space-y-6">
+  <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+    <div>
+      <h2 class="text-base sm:text-lg font-extrabold text-slate-900">Informasi Publik &amp; Kebijakan Toko</h2>
+      <p class="text-xs text-slate-500">Tautan informasi layanan pelanggan, syarat &amp; ketentuan, serta pengembalian dana yang dapat diakses publik.</p>
+    </div>
+    <span id="copyToast" class="text-xs font-semibold text-tokped-700 bg-tokped-50 px-3 py-1 rounded-full border border-tokped-200 hidden">
+      Tautan berhasil disalin!
+    </span>
+  </div>
+
+  <!-- Quick Copy Link Cards -->
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+    <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/70 flex flex-col justify-between gap-3">
+      <div>
+        <p class="text-xs font-bold text-tokped-700 uppercase">1. Dukungan Pelanggan</p>
+        <p id="linkPreview-cs" class="text-xs font-mono text-slate-700 break-all mt-1">#cs</p>
+      </div>
+      <div class="flex items-center gap-2 no-print">
+        <a href="#cs" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-white border border-slate-300 hover:bg-slate-100 text-slate-800">Buka Bagian</a>
+        <button type="button" onclick="copyAnchorLink('#cs')" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-charcoal hover:bg-zinc-800 text-white">Salin Link</button>
+      </div>
+    </div>
+
+    <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/70 flex flex-col justify-between gap-3">
+      <div>
+        <p class="text-xs font-bold text-tokped-700 uppercase">2. Terms and Conditions</p>
+        <p id="linkPreview-tnc" class="text-xs font-mono text-slate-700 break-all mt-1">#tnc</p>
+      </div>
+      <div class="flex items-center gap-2 no-print">
+        <a href="#tnc" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-white border border-slate-300 hover:bg-slate-100 text-slate-800">Buka Bagian</a>
+        <button type="button" onclick="copyAnchorLink('#tnc')" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-charcoal hover:bg-zinc-800 text-white">Salin Link</button>
+      </div>
+    </div>
+
+    <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/70 flex flex-col justify-between gap-3">
+      <div>
+        <p class="text-xs font-bold text-tokped-700 uppercase">3. Kebijakan Pengembalian Dana</p>
+        <p id="linkPreview-refund" class="text-xs font-mono text-slate-700 break-all mt-1">#kebijakan-refund</p>
+      </div>
+      <div class="flex items-center gap-2 no-print">
+        <a href="#kebijakan-refund" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-white border border-slate-300 hover:bg-slate-100 text-slate-800">Buka Bagian</a>
+        <button type="button" onclick="copyAnchorLink('#kebijakan-refund')" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-charcoal hover:bg-zinc-800 text-white">Salin Link</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Detailed Policy Blocks -->
+  <div class="space-y-5 pt-2">
+    <article id="cs" class="p-4 sm:p-5 rounded-2xl border border-slate-200 bg-white space-y-2 scroll-mt-24">
+      <h3 class="text-sm sm:text-base font-extrabold text-slate-900">Dukungan Pelanggan / Customer Service</h3>
+      <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+        Tim layanan pelanggan <strong>Wismilak Digital Services</strong> siap membantu pertanyaan terkait ketersediaan ukuran, detail produk <strong>Von Dutch Workshirt 1949 - Black</strong>, status pesanan, maupun kendala pengiriman.
+      </p>
+      <ul class="text-xs sm:text-sm text-slate-700 space-y-1 pt-1">
+        <li>• <strong>Jam Operasional:</strong> Senin – Minggu, pukul 09.00 – 21.00 WIB</li>
+        <li>• <strong>Email Layanan Pelanggan:</strong> handikanopendra@gmail.com</li>
+        <li>• <strong>Lokasi Pengiriman:</strong> Kota Bandung, Jawa Barat</li>
+      </ul>
+    </article>
+
+    <article id="tnc" class="p-4 sm:p-5 rounded-2xl border border-slate-200 bg-white space-y-2 scroll-mt-24">
+      <h3 class="text-sm sm:text-base font-extrabold text-slate-900">Terms and Conditions (Syarat &amp; Ketentuan)</h3>
+      <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+        Dengan melakukan pemesanan pada katalog <strong>Wismilak Digital Services</strong>, pembeli menyetujui ketentuan berikut:
+      </p>
+      <ul class="text-xs sm:text-sm text-slate-700 space-y-1 pt-1">
+        <li>• Harga produk tercantum dalam Rupiah (IDR) dan dapat berubah sewaktu-waktu sebelum pembayaran dikonfirmasi.</li>
+        <li>• Pembeli wajib memeriksa pilihan ukuran (S, M, L, XL) serta alamat tujuan pengiriman sebelum menyelesaikan pesanan.</li>
+        <li>• Setiap pesanan diproses setelah konfirmasi pembayaran diterima dan diverifikasi oleh sistem toko.</li>
+      </ul>
+    </article>
+
+    <article id="kebijakan-refund" class="p-4 sm:p-5 rounded-2xl border border-slate-200 bg-white space-y-2 scroll-mt-24">
+      <h3 class="text-sm sm:text-base font-extrabold text-slate-900">Kebijakan Pengembalian Dana / Refund Policy</h3>
+      <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+        Kami berkomitmen memberikan pengalaman belanja yang jelas dan adil untuk setiap transaksi <strong>Von Dutch Workshirt 1949 - Black</strong>:
+      </p>
+      <ul class="text-xs sm:text-sm text-slate-700 space-y-1 pt-1">
+        <li>• Pengajuan penukaran atau pengembalian dana berlaku maksimal <strong>2 × 24 jam</strong> setelah paket diterima dengan menyertakan video unboxing tanpa jeda.</li>
+        <li>• Barang yang dikembalikan harus dalam kondisi belum dipakai, belum dicuci, lengkap dengan label/tag dan kemasan aslinya.</li>
+        <li>• Apabila stok pengganti habis atau terjadi kesalahan kirim dari pihak toko, pengembalian dana akan diproses ke rekening/metode pembayaran asal setelah verifikasi selesai.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 mt-8 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+      <p>© <span id="yearSpan">2026</span> Wismilak Digital Services (POOCH_NEW). Semua hak dilindungi.</p>
+      <div class="flex items-center gap-4">
+        <a href="#cs" class="hover:text-slate-900">Dukungan Pelanggan</a>
+        <a href="#tnc" class="hover:text-slate-900">Terms &amp; Conditions</a>
+        <a href="#kebijakan-refund" class="hover:text-slate-900">Kebijakan Refund</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="fixed inset-0 z-40 hidden no-print">
+    <div onclick="toggleCartDrawer(false)" class="fixed inset-0 bg-black/50"></div>
+    <aside class="fixed right-0 top-0 bottom-0 w-full max-w-md bg-white shadow-xl flex flex-col justify-between z-10">
+      <div class="p-4 sm:p-5 border-b border-slate-200 flex items-center justify-between">
+        <h2 class="text-base font-extrabold text-slate-900">Keranjang Belanja</h2>
+        <button type="button" onclick="toggleCartDrawer(false)" class="px-2.5 py-1 rounded-lg text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-700">
+          Tutup
+        </button>
+      </div>
+      <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-4 sm:p-5 space-y-3"></div>
+      <div class="p-4 sm:p-5 border-t border-slate-200 bg-slate-50 space-y-3">
+        <div class="flex items-center justify-between text-sm font-extrabold text-slate-900">
+          <span>Total Pembayaran</span>
+          <span id="cartTotalDisplay">Rp150.000</span>
+        </div>
+        <button
+          type="button"
+          onclick="toggleCartDrawer(false); openInvoiceModal();"
+          class="w-full py-2.5 rounded-xl bg-tokped-600 hover:bg-tokped-700 text-white text-xs sm:text-sm font-bold transition"
+        >
+          Buat Invoice Pesanan
+        </button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Invoice Modal -->
+  <div id="invoiceModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+    <div onclick="closeInvoiceModal()" class="fixed inset-0 bg-black/50 no-print"></div>
+    <div class="relative z-10 w-full max-w-xl bg-white rounded-2xl border border-slate-200 shadow-2xl p-5 sm:p-6 space-y-4 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-3 border-b border-slate-200 pb-3">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-tokped-700">Invoice Digital Resmi</span>
+          <h3 class="text-lg font-extrabold text-slate-900">Wismilak Digital Services</h3>
+          <p class="text-xs text-slate-500">No. Invoice: <span id="invoiceCode" class="font-mono font-semibold text-slate-800">INV-WDS-1949</span></p>
+        </div>
+        <button type="button" onclick="closeInvoiceModal()" class="px-3 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-700 no-print">
+          Tutup
+        </button>
+      </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs bg-slate-50 p-3.5 rounded-xl border border-slate-200/80">
+    <div>
+      <p class="text-slate-400 font-semibold">PENJUAL</p>
+      <p class="font-bold text-slate-800 mt-0.5">Wismilak Digital Services (POOCH_NEW)</p>
+      <p class="text-slate-600">Kota Bandung, Indonesia</p>
+    </div>
+    <div>
+      <label for="buyerNameInput" class="text-slate-400 font-semibold block">NAMA PEMBELI</label>
+      <input
+        id="buyerNameInput"
+        type="text"
+        value="Pelanggan Setia"
+        oninput="updateInvoicePreview()"
+        class="mt-1 w-full px-2.5 py-1 rounded-lg bg-white border border-slate-300 text-xs font-semibold text-slate-800"
+      />
+    </div>
+  </div>
+
+  <div id="invoiceItemsList" class="border border-slate-200 rounded-xl divide-y divide-slate-200 text-xs sm:text-sm"></div>
+
+  <div class="flex items-center justify-between pt-2 border-t border-slate-200">
+    <span class="text-xs sm:text-sm font-bold text-slate-600">Total Tagihan</span>
+    <span id="invoiceTotalAmount" class="text-lg sm:text-xl font-extrabold text-tokped-700">Rp150.000</span>
+  </div>
+
+  <div class="flex flex-wrap items-center justify-end gap-2 pt-2 no-print">
+    <button type="button" onclick="window.print()" class="px-4 py-2 rounded-xl bg-charcoal hover:bg-zinc-800 text-white text-xs font-bold transition">
+      Cetak / Simpan PDF
+    </button>
+  </div>
+</div>
+  </div>
+
+  <!-- Customer Chat Modal -->
+  <div id="chatModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 no-print">
+    <div onclick="toggleChatModal(false)" class="fixed inset-0 bg-black/50"></div>
+    <div class="relative z-10 w-full max-w-md bg-white rounded-2xl border border-slate-200 shadow-2xl overflow-hidden flex flex-col">
+      <div class="px-4 py-3 bg-charcoal text-white flex items-center justify-between">
+        <div>
+          <p class="text-xs font-bold">Chat Pelanggan — Wismilak Digital Services</p>
+          <p class="text-[11px] text-zinc-300">Balasan cepat • POOCH_NEW</p>
+        </div>
+        <button type="button" onclick="toggleChatModal(false)" class="px-2.5 py-1 rounded-lg bg-zinc-800 hover:bg-zinc-700 text-xs font-semibold">
+          Tutup
+        </button>
+      </div>
+
+  <div id="chatMessages" class="p-4 space-y-3 bg-slate-50 max-h-80 overflow-y-auto text-xs">
+    <div class="bg-white border border-slate-200 rounded-2xl rounded-tl-xs p-3 text-slate-700 space-y-2 shadow-2xs">
+      <p>Halo Kak! Selamat datang di <strong>Wismilak Digital Services (POOCH_NEW)</strong>. Ada yang bisa kami bantu terkait <em>Von Dutch Workshirt 1949 - Black</em>?</p>
+      <div class="flex items-center gap-2.5 p-2 rounded-xl bg-slate-50 border border-slate-200/80">
+        <img id="chatProductThumb" alt="Von Dutch Workshirt 1949 - Black" class="w-11 h-11 rounded-lg object-contain bg-white border border-slate-200 shrink-0" />
+        <div class="leading-tight">
+          <p class="font-bold text-slate-900">Von Dutch Workshirt 1949 - Black</p>
+          <p class="text-tokped-700 font-semibold mt-0.5">Rp150.000 • Ready S, M, L, XL</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <form onsubmit="sendChatMessage(event)" class="p-3 bg-white border-t border-slate-200 flex items-center gap-2">
+    <input
+      id="chatInput"
+      type="text"
+      placeholder="Tulis pesan pertanyaan..."
+      class="flex-1 px-3 py-2 text-xs rounded-xl border border-slate-300 focus:border-tokped-600 focus:outline-none"
+    />
+    <button type="submit" class="px-3.5 py-2 rounded-xl bg-tokped-600 hover:bg-tokped-700 text-white text-xs font-bold">
+      Kirim
+    </button>
+  </form>
+</div>
+  </div>
+
+  <script>
+    // Self-contained SVG Data URL generator for Von Dutch Workshirt 1949 - Black
+    function buildWorkshirtSvgDataUrl(variantMode = 'front') {
+      const badgeLayer = variantMode = 'chestPatch'
+        ? `<rect x="36" y="330" width="328" height="32" rx="10" fill="#18181b"/><text x="200" y="350" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="10.5" fill="#ffffff">DETAIL BORDIR "THE ORIGINATOR Est. 1929" &amp; PATCH</text>`
+        : variantMode = 'back'
+          ? `<rect x="18" y="18" width="136" height="24" rx="12" fill="#18181b"/><text x="86" y="33" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="10" fill="#ffffff">WORKSHIRT BLACK</text>`
+          : variantMode = 'sizechart'
+            ? `<rect x="18" y="18" width="136" height="24" rx="12" fill="#007709"/><text x="86" y="33" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="10" fill="#ffffff">SIZE S - XL READY</text>`
+            : '';
+
+      const svgMarkup = `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+          <rect width="400" height="400" rx="22" fill="#ffffff"/>
+          <ellipse cx="200" cy="364" rx="114" ry="12" fill="#e2e8f0" opacity="0.7"/>
+          <path d="M142 64 L96 86 L42 152 L84 178 L114 140 L114 324 Q200 356 286 324 L286 140 L316 178 L358 152 L304 86 L258 64 L228 74 L200 104 L172 74 Z" fill="#121215" stroke="#09090b" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M172 74 L142 64 L148 112 L196 106 Z" fill="#18181b" stroke="#27272a" stroke-width="1.6"/>
+          <path d="M228 74 L258 64 L252 112 L204 106 Z" fill="#18181b" stroke="#27272a" stroke-width="1.6"/>
+          <rect x="182" y="76" width="36" height="16" rx="3" fill="#09090b" stroke="#3f3f46" stroke-width="1.2"/>
+          <text x="200" y="87" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="7" fill="#e4e4e7">Von Dutch</text>
+          <line x1="200" y1="104" x2="200" y2="334" stroke="#27272a" stroke-width="2.2"/>
+          <circle cx="200" cy="130" r="3.6" fill="#18181b" stroke="#52525b" stroke-width="1.3"/>
+          <circle cx="200" cy="168" r="3.6" fill="#18181b" stroke="#52525b" stroke-width="1.3"/>
+          <circle cx="200" cy="206" r="3.6" fill="#18181b" stroke="#52525b" stroke-width="1.3"/>
+          <circle cx="200" cy="244" r="3.6" fill="#18181b" stroke="#52525b" stroke-width="1.3"/>
+          <circle cx="200" cy="282" r="3.6" fill="#18181b" stroke="#52525b" stroke-width="1.3"/>
+          <circle cx="200" cy="316" r="3.6" fill="#18181b" stroke="#52525b" stroke-width="1.3"/>
+          <text x="153" y="132" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="700" font-size="5.5" fill="#dc2626" letter-spacing="0.8">THE ORIGINATOR</text>
+          <text x="153" y="144" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="11" fill="#ef4444">Est. 1929</text>
+          <path d="M128 156 L178 156 L178 214 Q178 220 172 220 L134 220 Q128 220 128 214 Z" fill="#141417" stroke="#27272a" stroke-width="1.6"/>
+          <path d="M128 156 L178 156 L178 175 Q153 181 128 175 Z" fill="#18181b" stroke="#3f3f46" stroke-width="1.3"/>
+          <circle cx="153" cy="171" r="2.8" fill="#111113" stroke="#52525b" stroke-width="1.1"/>
+          <ellipse cx="247" cy="136" rx="28" ry="15.5" fill="#ffffff" stroke="#b91c1c" stroke-width="1.8"/>
+          <ellipse cx="247" cy="136" rx="24.5" ry="12.2" fill="#c81e1e"/>
+          <text x="247" y="139" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="8.8" fill="#ffffff">Von Dutch</text>
+          <path d="M222 156 L272 156 L272 214 Q272 220 266 220 L228 220 Q222 220 222 214 Z" fill="#141417" stroke="#27272a" stroke-width="1.6"/>
+          <path d="M222 156 L272 156 L272 175 Q247 181 222 175 Z" fill="#18181b" stroke="#3f3f46" stroke-width="1.3"/>
+          <circle cx="247" cy="171" r="2.8" fill="#111113" stroke="#52525b" stroke-width="1.1"/>
+          <line x1="53" y1="138" x2="94" y2="164" stroke="#27272a" stroke-width="1.8"/>
+          <line x1="347" y1="138" x2="306" y2="164" stroke="#27272a" stroke-width="1.8"/>
+          ${badgeLayer}
+        </svg>
+      `.trim();
+
+      return 'data:image/svg+xml;utf8,' + encodeURIComponent(svgMarkup);
+    }
+
+    const DEFAULT_PHOTO = buildWorkshirtSvgDataUrl('front');
+
+    const product = {
+      id: 'von-dutch-workshirt',
+      title: 'Von Dutch Workshirt 1949 - Black',
+      categoryLabel: 'Kemeja Kerja / Streetwear & Apparel',
+      price: 150000,
+      originalPrice: 215000,
+      discount: '30% OFF',
+      sold: 1,
+      rating: '5.0',
+      reviewCount: 1,
+      stock: 12,
+      sizes: ['S', 'M', 'L', 'XL'],
+      defaultPhoto: DEFAULT_PHOTO,
+      customPhoto: null,
+      views: ['front', 'chestPatch', 'back', 'sizechart'],
+      sizeChart: [
+        { size: 'S', chest: '50 cm', length: '68 cm', sleeve: '22 cm' },
+        { size: 'M', chest: '52 cm', length: '70 cm', sleeve: '23 cm' },
+        { size: 'L', chest: '54 cm', length: '72 cm', sleeve: '24 cm' },
+        { size: 'XL', chest: '57 cm', length: '74 cm', sleeve: '25 cm' }
+      ]
+    };
+
+    let selectedSize = 'L';
+    let selectedColor = 'Black';
+    let currentQty = 1;
+    let activeViewIndex = 0;
+    let activeTab = 'detail';
+    let cart = [
+      {
+        id: product.id,
+        title: product.title,
+        color: selectedColor,
+        size: selectedSize,
+        price: product.price,
+        qty: 1,
+        note: ''
+      }
+    ];
+
+    function formatRupiah(num) {
+      return 'Rp' + Number(num || 0).toLocaleString('id-ID');
+    }
+
+    function getActivePhotoUrl(viewType = 'front') {
+      if (product.customPhoto) return product.customPhoto;
+      if (viewType = 'chestPatch' || viewType = 'back' || viewType = 'sizechart') {
+        return buildWorkshirtSvgDataUrl(viewType);
+      }
+      return product.defaultPhoto;
+    }
+
+    function renderGalleryAndThumbs() {
+      const mainImg = document.getElementById('mainProductImg');
+      const miniImg = document.getElementById('miniThumbImg');
+      const chatImg = document.getElementById('chatProductThumb');
+      const strip = document.getElementById('thumbnailStrip');
+
+      const currentView = product.views[activeViewIndex] || 'front';
+      const activeSrc = getActivePhotoUrl(currentView);
+      const primarySrc = getActivePhotoUrl('front');
+
+      [mainImg, miniImg, chatImg].forEach((el) => {
+        if (!el) return;
+        el.src = el = mainImg ? activeSrc : primarySrc;
+        el.onerror = function () {
+          this.onerror = null;
+          this.src = DEFAULT_PHOTO;
+        };
+      });
+
+      strip.innerHTML = product.views.map((view, idx) => {
+        const thumbSrc = getActivePhotoUrl(view);
+        const isSelected = idx = activeViewIndex;
+        return `
+          <button
+            type="button"
+            onclick="selectThumbnail(${idx})"
+            class="aspect-square rounded-xl border ${isSelected ? 'border-tokped-600 ring-2 ring-tokped-500/30' : 'border-slate-200 hover:border-slate-300'} bg-white overflow-hidden p-1 transition"
+          >
+            <img
+              src="${thumbSrc}"
+              alt="Tampilan ${idx + 1} ${product.title}"
+              class="w-full h-full object-contain"
+              onerror="this.onerror=null;this.src='${DEFAULT_PHOTO}';"
+            />
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectThumbnail(index) {
+      activeViewIndex = index;
+      renderGalleryAndThumbs();
+    }
+
+    function renderSizeButtons() {
+      const container = document.getElementById('sizeButtons');
+      container.innerHTML = product.sizes.map((sz) => {
+        const active = sz = selectedSize;
+        return `
+          <button
+            type="button"
+            onclick="selectSize('${sz}')"
+            class="px-4 py-1.5 rounded-xl text-xs font-bold border transition ${active ? 'border-tokped-600 bg-tokped-50 text-tokped-700' : 'border-slate-300 bg-white text-slate-700 hover:bg-slate-50'}"
+          >
+            ${sz}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectColor(color) {
+      selectedColor = color;
+      document.getElementById('selectedColorLabel').textContent = color.toUpperCase();
+      updatePurchaseSummary();
+    }
+
+    function selectSize(size) {
+      selectedSize = size;
+      document.getElementById('selectedSizeLabel').textContent = size;
+      renderSizeButtons();
+      updatePurchaseSummary();
+    }
+
+    function changeQty(delta) {
+      const next = currentQty + delta;
+      if (next < 1 || next > product.stock) return;
+      currentQty = next;
+      updatePurchaseSummary();
+    }
+
+    function updatePurchaseSummary() {
+      document.getElementById('qtyValue').textContent = currentQty;
+      document.getElementById('purchaseVariantSummary').textContent = `${selectedColor}, Ukuran ${selectedSize}`;
+      document.getElementById('stockDisplay').textContent = `${product.stock} tersedia`;
+      document.getElementById('subtotalDisplay').textContent = formatRupiah(product.price * currentQty);
+    }
+
+    function switchTab(tabName) {
+      activeTab = tabName;
+      ['detail', 'size', 'shipping'].forEach((name) => {
+        const btn = document.getElementById(`tabBtn-${name}`);
+        if (!btn) return;
+        if (name = tabName) {
+          btn.className = 'pb-2.5 border-b-2 border-tokped-600 text-tokped-700';
+        } else {
+          btn.className = 'pb-2.5 border-b-2 border-transparent text-slate-500 hover:text-slate-800';
+        }
+      });
+
+      const content = document.getElementById('tabContent');
+      if (tabName = 'detail') {
+        content.innerHTML = `
+          <p><strong>Von Dutch Workshirt 1949 - Black</strong> hadir dengan potongan kemeja kerja lengan pendek bernuansa klasik hitam pekat, detail bordir <em>"THE ORIGINATOR Est. 1929"</em> di dada kanan, serta patch oval merah-putih <em>Von Dutch</em> di dada kiri.</p>
+          <p>Nyaman digunakan untuk aktivitas harian, gaya kasual/streetwear, maupun seragam kerja bergaya retro.</p>
+        `;
+      } else if (tabName = 'size') {
+        content.innerHTML = `
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border border-slate-200 rounded-xl overflow-hidden text-xs">
+              <thead class="bg-slate-100 text-slate-700">
+                <tr>
+                  <th class="px-3 py-2">Ukuran</th>
+                  <th class="px-3 py-2">Lebar Dada</th>
+                  <th class="px-3 py-2">Panjang Baju</th>
+                  <th class="px-3 py-2">Panjang Lengan</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200">
+                ${product.sizeChart.map((row) => `
+                  <tr>
+                    <td class="px-3 py-2 font-bold text-slate-900">${row.size}</td>
+                    <td class="px-3 py-2">${row.chest}</td>
+                    <td class="px-3 py-2">${row.length}</td>
+                    <td class="px-3 py-2">${row.sleeve}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        `;
+      } else {
+        content.innerHTML = `
+          <p>Pesanan dikemas dan dikirim dari <strong>Kota Bandung</strong> setiap hari kerja.</p>
+          <p>Tersedia layanan pengiriman reguler dan instan/sameday sesuai jangkauan kurir tujuan.</p>
+        `;
+      }
+    }
+
+    function renderCatalogCard(query = '') {
+      const grid = document.getElementById('catalogGrid');
+      const normalized = query.trim().toLowerCase();
+      const matches = !normalized || product.title.toLowerCase().includes(normalized) || product.categoryLabel.toLowerCase().includes(normalized);
+
+      if (!matches) {
+        grid.innerHTML = `
+          <div class="col-span-full p-8 text-center rounded-xl border border-dashed border-slate-300 text-xs text-slate-500">
+            Produk tidak ditemukan untuk kata kunci "<strong>${query}</strong>".
+          </div>
+        `;
+        return;
+      }
+
+      const cardPhoto = getActivePhotoUrl('front');
+      grid.innerHTML = `
+        <article class="rounded-2xl border border-slate-200 bg-white overflow-hidden hover:shadow-md transition flex flex-col">
+          <a href="#katalog" class="aspect-square bg-white border-b border-slate-100 p-3 flex items-center justify-center">
+            <img
+              src="${cardPhoto}"
+              alt="${product.title}"
+              class="w-full h-full object-contain"
+              onerror="this.onerror=null;this.src='${DEFAULT_PHOTO}';"
+            />
+          </a>
+          <div class="p-3.5 flex-1 flex flex-col justify-between gap-2">
+            <div>
+              <p class="text-[11px] text-slate-500">${product.categoryLabel}</p>
+              <h3 class="text-sm font-bold text-slate-900 mt-0.5 line-clamp-2">${product.title}</h3>
+              <p class="text-base font-extrabold text-slate-900 mt-1.5">${formatRupiah(product.price)}</p>
+            </div>
+            <div class="flex items-center justify-between text-xs text-slate-500 pt-2 border-t border-slate-100">
+              <span>★ ${product.rating} • Terjual ${product.sold}</span>
+              <span class="font-semibold text-tokped-700">Ready</span>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function handleSearch(val) {
+      renderCatalogCard(val);
+    }
+
+    function toggleUrlBox() {
+      document.getElementById('photoUrlBox').classList.toggle('hidden');
+    }
+
+    function handlePhotoUpload(event) {
+      try {
+        const file = event.target.files && event.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function (e) {
+          if (e.target && typeof e.target.result = 'string') {
+            product.customPhoto = e.target.result;
+            renderGalleryAndThumbs();
+            renderCatalogCard(document.getElementById('searchInput').value);
+            document.getElementById('photoStatusText').textContent = `Foto lokal terpasang: ${file.name}`;
+          }
+        };
+        reader.readAsDataURL(file);
+      } catch (err) {
+        document.getElementById('photoStatusText').textContent = 'Gagal memuat file foto.';
+      }
+    }
+
+    function applyPhotoUrl() {
+      const input = document.getElementById('photoUrlInput');
+      const url = (input.value || '').trim();
+      if (!url) return;
+      product.customPhoto = url;
+      renderGalleryAndThumbs();
+      renderCatalogCard(document.getElementById('searchInput').value);
+      document.getElementById('photoStatusText').textContent = 'Foto dari URL diterapkan.';
+    }
+
+    function resetProductPhoto() {
+      product.customPhoto = null;
+      const fileInput = document.getElementById('photoFileInput');
+      if (fileInput) fileInput.value = '';
+      renderGalleryAndThumbs();
+      renderCatalogCard(document.getElementById('searchInput').value);
+      document.getElementById('photoStatusText').textContent = 'Menampilkan foto katalog bawaan Von Dutch Workshirt 1949 - Black.';
+    }
+
+    function addToCart() {
+      const note = document.getElementById('orderNoteInput').value.trim();
+      const existingIndex = cart.findIndex((item) => item.size = selectedSize && item.color = selectedColor && item.note = note);
+      if (existingIndex > -1) {
+        cart[existingIndex].qty = Math.min(product.stock, cart[existingIndex].qty + currentQty);
+      } else {
+        cart.push({
+          id: product.id,
+          title: product.title,
+          color: selectedColor,
+          size: selectedSize,
+          price: product.price,
+          qty: currentQty,
+          note
+        });
+      }
+      renderCart();
+      toggleCartDrawer(true);
+    }
+
+    function removeCartItem(index) {
+      cart.splice(index, 1);
+      renderCart();
+    }
+
+    function renderCart() {
+      const container = document.getElementById('cartItemsContainer');
+      const totalQty = cart.reduce((acc, item) => acc + item.qty, 0);
+      const totalPrice = cart.reduce((acc, item) => acc + item.price * item.qty, 0);
+
+      document.getElementById('cartBadge').textContent = totalQty;
+      document.getElementById('cartTotalDisplay').textContent = formatRupiah(totalPrice);
+
+      if (!cart.length) {
+        container.innerHTML = `<p class="text-xs text-slate-500 text-center py-8">Keranjang belanja masih kosong.</p>`;
+        return;
+      }
+
+      const thumb = getActivePhotoUrl('front');
+      container.innerHTML = cart.map((item, idx) => `
+        <div class="flex gap-3 p-3 rounded-xl border border-slate-200 bg-white">
+          <img src="${thumb}" alt="${item.title}" class="w-14 h-14 rounded-lg object-contain border border-slate-100 shrink-0" onerror="this.onerror=null;this.src='${DEFAULT_PHOTO}';" />
+          <div class="flex-1 min-w-0">
+            <p class="text-xs font-bold text-slate-900 truncate">${item.title}</p>
+            <p class="text-[11px] text-slate-500">Warna: ${item.color} • Ukuran: ${item.size} • Qty: ${item.qty}</p>
+            ${item.note ? `<p class="text-[11px] text-slate-600 italic mt-0.5">Catatan: ${item.note}</p>` : ''}
+            <div class="flex items-center justify-between mt-2">
+              <span class="text-xs font-extrabold text-slate-900">${formatRupiah(item.price * item.qty)}</span>
+              <button type="button" onclick="removeCartItem(${idx})" class="text-[11px] font-semibold text-rose-600 hover:underline">Hapus</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleCartDrawer(open) {
+      const drawer = document.getElementById('cartDrawer');
+      drawer.classList.toggle('hidden', !open);
+    }
+
+    function openInvoiceModal() {
+      updateInvoicePreview();
+      const modal = document.getElementById('invoiceModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeInvoiceModal() {
+      const modal = document.getElementById('invoiceModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function updateInvoicePreview() {
+      const itemsToRender = cart.length ? cart : [{
+        title: product.title,
+        color: selectedColor,
+        size: selectedSize,
+        price: product.price,
+        qty: currentQty,
+        note: document.getElementById('orderNoteInput').value.trim()
+      }];
+
+      const listEl = document.getElementById('invoiceItemsList');
+      listEl.innerHTML = itemsToRender.map((item) => `
+        <div class="p-3 flex items-center justify-between gap-3">
+          <div>
+            <p class="font-bold text-slate-900">${item.title}</p>
+            <p class="text-xs text-slate-500">Varian: ${item.color}, Ukuran ${item.size} × ${item.qty}</p>
+          </div>
+          <span class="font-bold text-slate-900">${formatRupiah(item.price * item.qty)}</span>
+        </div>
+      `).join('');
+
+      const total = itemsToRender.reduce((sum, item) => sum + item.price * item.qty, 0);
+      document.getElementById('invoiceTotalAmount').textContent = formatRupiah(total);
+    }
+
+    function toggleChatModal(open) {
+      const modal = document.getElementById('chatModal');
+      modal.classList.toggle('hidden', !open);
+      modal.classList.toggle('flex', open);
+    }
+
+    function sendChatMessage(event) {
+      event.preventDefault();
+      const input = document.getElementById('chatInput');
+      const text = input.value.trim();
+      if (!text) return;
+
+      const box = document.getElementById('chatMessages');
+      const userBubble = document.createElement('div');
+      userBubble.className = 'ml-auto max-w-[85%] bg-tokped-600 text-white rounded-2xl rounded-tr-xs px-3.5 py-2';
+      userBubble.textContent = text;
+      box.appendChild(userBubble);
+
+      const replyBubble = document.createElement('div');
+      replyBubble.className = 'bg-white border border-slate-200 rounded-2xl rounded-tl-xs px-3.5 py-2 text-slate-700 max-w-[85%]';
+      replyBubble.textContent = 'Terima kasih Kak! Pesan Anda sudah tercatat. Untuk Von Dutch Workshirt 1949 - Black (Rp150.000), ukuran S, M, L, dan XL tersedia.';
+      box.appendChild(replyBubble);
+
+      input.value = '';
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function refreshAnchorLabels() {
+      const baseUrl = window.location.href.split('#')[0];
+      const csEl = document.getElementById('linkPreview-cs');
+      const tncEl = document.getElementById('linkPreview-tnc');
+      const refundEl = document.getElementById('linkPreview-refund');
+      if (csEl) csEl.textContent = `${baseUrl}#cs`;
+      if (tncEl) tncEl.textContent = `${baseUrl}#tnc`;
+      if (refundEl) refundEl.textContent = `${baseUrl}#kebijakan-refund`;
+    }
+
+    function copyAnchorLink(hash) {
+      const baseUrl = window.location.href.split('#')[0];
+      const fullUrl = `${baseUrl}${hash}`;
+      try {
+        const temp = document.createElement('input');
+        temp.value = fullUrl;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+      } catch (err) {
+        // Fallback ignored
+      }
+      const toast = document.getElementById('copyToast');
+      if (toast) {
+        toast.textContent = `Tautan disalin: ${fullUrl}`;
+        toast.classList.remove('hidden');
+        setTimeout(() => toast.classList.add('hidden'), 2500);
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('yearSpan').textContent = new Date().getFullYear();
+      renderSizeButtons();
+      updatePurchaseSummary();
+      switchTab('detail');
+      renderGalleryAndThumbs();
+      renderCatalogCard('');
+      renderCart();
+      refreshAnchorLabels();
+    });
+  </script>
+
+</body>
+</html>
+
